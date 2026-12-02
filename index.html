@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Farias | Full-Stack Developer & Mechatronics</title>
+  <meta name="description" content="Portafolio de David Farias — Desarrollo Web Full-Stack (Python, Django, SQL, JS) e Ingeniería en Mecatrónica (C, automatización, IoT)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">DF<span>0-0</span></a>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="badge">Disponible para empleo y proyectos freelance</p>
+      <h1>Hola, soy <span>David Farias</span></h1>
+      <p class="subtitle">
+        Full-Stack Web Developer en formación &amp; Ingeniero en Mecatrónica.
+        Construyo aplicaciones web, APIs y herramientas de automatización conectando software moderno con fundamentos de ingeniería.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="https://github.com/DF0-0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub @DF0-0</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section container">
+      <h2>Sobre mí</h2>
+      <p class="section-text">
+        Mi enfoque combina el mundo del <strong>desarrollo web full-stack</strong> (Python, Django, SQL, HTML, CSS y JavaScript)
+        con la <strong>ingeniería en mecatrónica</strong> (programación en C, control y automatización).
+        Cada día documento mi avance técnico y construyo proyectos orientados a resolver problemas reales.
+      </p>
+    </section>
+
+    <section id="proyectos" class="section container">
+      <h2>Proyectos destacados</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-tag">Python · Django · SQLite</div>
+          <h3>Alke Wallet (Web App)</h3>
+          <p>Aplicación web financiera desarrollada con Django, enfocada en modelos relacionales, ORM, migraciones y CRUD completo.</p>
+          <a href="https://github.com/DF0-0/ABP7" target="_blank" rel="noopener noreferrer" class="card-link">Ver repositorio →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Python · POO · PlantUML</div>
+          <h3>Gestor Inteligente de Clientes</h3>
+          <p>Sistema modular orientado a objetos con herencia, polimorfismo, validaciones personalizadas y persistencia en JSON.</p>
+          <a href="https://github.com/DF0-0/ABP4" target="_blank" rel="noopener noreferrer" class="card-link">Ver repositorio →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Python · CLI · PEP 8</div>
+          <h3>Sistema de Gestión de Productos</h3>
+          <p>Aplicación de consola para control de inventario con operaciones CRUD y cálculos financieros con algoritmos recursivos.</p>
+          <a href="https://github.com/DF0-0/gestion-productos" target="_blank" rel="noopener noreferrer" class="card-link">Ver repositorio →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">SQL · Base de Datos</div>
+          <h3>Alke Wallet (Modelo Relacional)</h3>
+          <p>Diseño de base de datos relacional y scripts SQL para la gestión de usuarios, monedas y transacciones financieras.</p>
+          <a href="https://github.com/DF0-0/ABP5" target="_blank" rel="noopener noreferrer" class="card-link">Ver repositorio →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section container">
+      <h2>Stack y ruta técnica</h2>
+      <div class="stack-grid">
+        <div class="stack-box">
+          <h3>Base actual</h3>
+          <ul>
+            <li>Python &amp; Django</li>
+            <li>C (lógica y sistemas embebidos)</li>
+            <li>HTML5, CSS3, Bootstrap &amp; JavaScript</li>
+            <li>SQL &amp; SQLite</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="stack-box">
+          <h3>En progreso</h3>
+          <ul>
+            <li>TypeScript &amp; React</li>
+            <li>FastAPI &amp; PostgreSQL</li>
+            <li>Docker &amp; despliegue en la nube</li>
+            <li>C++ / ESP32 &amp; protocolos IoT (MQTT / WebSockets)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section container contact">
+      <h2>¿Trabajamos juntos?</h2>
+      <p class="section-text">
+        Abierto a oportunidades laborales junior/trainee, colaboraciones técnicas y proyectos freelance de desarrollo web o automatización.
+      </p>
+      <a href="mailto:davidafariasf@gmail.com" class="btn btn-primary">davidafariasf@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> David Farias · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
